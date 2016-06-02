@@ -5,3 +5,5 @@
 * https://www.likealocalguide.com/
 * http://travel.cnn.com/explorations/life/locals-over-tour-agencies-429903/
 * http://www.tripbod.com/
+* http://www.yfuusa.org/educators/model-school-program/
+* http://www.gng.org/what-we-do
